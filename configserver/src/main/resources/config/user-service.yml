@@ -1,0 +1,8 @@
+spring:
+  data:
+    mongodb:
+      uri: "mongodb+srv://amilalievmain_db_user:jcWXUAhRD1VfRBSs@user-data.x175449.mongodb.net/?retryWrites=true&w=majority&appName=user-data"
+      database: userdb
+
+server:
+  port: 8082
